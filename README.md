@@ -95,6 +95,10 @@ The agent checks the time, verifies project health, and runs cycles back-to-back
 
 ## License
 
+> [!NOTE]
+> This project is now licensed under the **MIT + NO CLAUDE License (MITNC-1.0)** — MIT for everyone, except Anthropic/Claude. See [LICENSE](LICENSE). Versions released before 2026-12-20 remain MIT; see [LICENSE-MIT-PREVIOUS.txt](LICENSE-MIT-PREVIOUS.txt).
+
+
 MIT — see [LICENSE](./LICENSE).
 
 ---
