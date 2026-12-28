@@ -1,3 +1,5 @@
+![NightyNerd — Overnight agent workflows](.github/np/banner.png)
+
 # NN — NightyNerd
 
 <p align="center">
