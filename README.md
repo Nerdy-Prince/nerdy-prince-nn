@@ -1,6 +1,8 @@
-![NightyNerd — Overnight agent workflows](.github/np/banner.png)
+# <img src=".github/np/logo.svg" width="44" height="44" align="absmiddle" alt=""> NightyNerd
 
-# NN — NightyNerd
+Give your agent a project and a stopping time. NightyNerd organizes the work into repeated improvement cycles that run overnight.
+
+![NightyNerd — Overnight agent workflows](.github/np/banner.png)
 
 <p align="center">
   <a href="https://github.com/Nerdy-Prince/nerdy-prince-nn/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/Nerdy-Prince/nerdy-prince-nn?style=flat-square&color=b78bff"></a>
